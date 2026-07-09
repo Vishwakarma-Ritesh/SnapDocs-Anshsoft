@@ -43,6 +43,8 @@ SnapDocs is designed as a modern enterprise platform with the following pillars:
 
 ## Architecture at a glance
 
+![SnapDocs Enterprise Architecture](docs/architecture-diagram.svg)
+
 ```mermaid
 flowchart LR
     A[Users / Business Teams] --> B[Web Portal]

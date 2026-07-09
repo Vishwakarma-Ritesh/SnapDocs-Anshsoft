@@ -1,0 +1,43 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <rect x="60" y="40" width="1080" height="620" rx="20" fill="#ffffff" stroke="#dbe4f0" stroke-width="2"/>
+  <text x="600" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#0f172a">SnapDocs Enterprise Architecture</text>
+  <text x="600" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#475569">AI-powered document, audit, and knowledge management platform</text>
+
+  <rect x="140" y="180" width="220" height="110" rx="16" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2"/>
+  <text x="250" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Users</text>
+  <text x="250" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Business Teams</text>
+
+  <rect x="460" y="180" width="220" height="110" rx="16" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+  <text x="570" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Web Portal</text>
+  <text x="570" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Access & Workflow</text>
+
+  <rect x="780" y="180" width="220" height="110" rx="16" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="890" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Document Layer</text>
+  <text x="890" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Upload, Store, Manage</text>
+
+  <rect x="250" y="380" width="220" height="110" rx="16" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="360" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Search &amp; Indexing</text>
+  <text x="360" y="452" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Semantic Retrieval</text>
+
+  <rect x="490" y="380" width="220" height="110" rx="16" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+  <text x="600" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Audit Engine</text>
+  <text x="600" y="452" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Templates &amp; Records</text>
+
+  <rect x="730" y="380" width="220" height="110" rx="16" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="840" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Security &amp; Access</text>
+  <text x="840" y="452" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">RBAC, Compliance</text>
+
+  <line x1="360" y1="290" x2="460" y2="180" stroke="#64748b" stroke-width="2"/>
+  <line x1="680" y1="235" x2="780" y2="235" stroke="#64748b" stroke-width="2"/>
+  <line x1="780" y1="290" x2="470" y2="380" stroke="#64748b" stroke-width="2"/>
+  <line x1="890" y1="290" x2="600" y2="380" stroke="#64748b" stroke-width="2"/>
+  <line x1="890" y1="290" x2="840" y2="380" stroke="#64748b" stroke-width="2"/>
+
+  <rect x="220" y="560" width="760" height="60" rx="16" fill="#0f172a"/>
+  <text x="600" y="598" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Central Knowledge Repository</text>
+
+  <line x1="360" y1="490" x2="470" y2="560" stroke="#64748b" stroke-width="2"/>
+  <line x1="600" y1="490" x2="600" y2="560" stroke="#64748b" stroke-width="2"/>
+  <line x1="840" y1="490" x2="730" y2="560" stroke="#64748b" stroke-width="2"/>
+</svg>
